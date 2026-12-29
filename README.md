@@ -28,25 +28,27 @@ Loading Olexify.exe...
 
 <a href="https://kitsumi.org"><img align="right" width="190" src="https://github.com/user-attachments/assets/e342d2b9-62fa-4ecf-9c3f-a4324c2a176b" alt="Kitsumi" /></a>
 
-A browser extension that turns whatever you were already going to watch into study material. Hover a word and you get the reading, the definition, the grammar, how common it is and how hard it is. Study Mode takes the line you're on and turns it into vocabulary practice, and anything worth keeping goes to Anki with its sentence, a screenshot and the audio.
+A browser extension, and now an app for iPhone, iPad, Mac and Android, that turns whatever you were already going to watch into study material. Hover a word and you get the reading, the definition, the grammar, how common it is and how hard it is. Study Mode takes the line you're on and turns it into vocabulary practice, and anything worth keeping goes to Anki with its sentence, a screenshot and the audio.
+
+On Apple devices it works inside Safari, with its own spaced-repetition review.
 
 The watching is the easy part. The tool is there so your effort goes into the language instead of the setup.
 
-[![Firefox](https://img.shields.io/badge/Firefox-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/firefox/addon/Kitsumi/) [![Chrome](https://img.shields.io/badge/Chrome-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/kitsumi/ciiembegoahhehnfdkbanhioobokjdkd) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Olexify/Kitsumi)
+[![Firefox](https://img.shields.io/badge/Firefox-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/firefox/addon/Kitsumi/) [![Chrome](https://img.shields.io/badge/Chrome-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/kitsumi/ciiembegoahhehnfdkbanhioobokjdkd) [![App Store](https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/us/app/kitsumi/id6846770688) [![Google Play](https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=org.kitsumi.app) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Olexify/Kitsumi)
 
-46 languages, works with Yomitan dictionaries. No accounts, no telemetry, and your study data never leaves the browser. It grants me eternal pride and has a piece of my heart in it.
+46 languages, works with Yomitan dictionaries. No accounts, no telemetry, and your study data stays on your device. It grants me eternal pride and has a piece of my heart in it.
 
 <div style="clear: right;"></div>
 
 ### 🦁 LeoNote · [LeoNote.app](https://leonote.app) 
 
-A knowledge workspace for Windows that works the second you open it. Notes, a research graph, browser-style workspaces, tasks, documents, spreadsheets, and a media player built in. It's for the part of studying that happens after the lesson. Friendly to AI agents, and you pay once.
+A knowledge workspace for Windows, Linux, iPhone and iPad (Android in preview) that works the second you open it. Notes, a research graph, browser-style workspaces, tasks, documents, spreadsheets, and a media player built in. It's for the part of studying that happens after the lesson. Friendly to AI agents, and free.
 
-[![Source](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Olexify/Leonote)
+[![App Store](https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/us/app/leonote/id6848316539) [![Source](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Olexify/Leonote)
 
 ### ♟️ Rook, Paper, Scissors! · [RookPaperScissors.com](https://rookpaperscissors.com)
 
-After you've done learning, you deserve a moment of joy with family and friends for your soul. In that case what could be more fun than Chess, with a quirk that nobody agreed the rules. Power-up tiles, rule cards, chaos events, multiplayer with Twitch chat wired in(must be a infamous streamers wild dream), and the best thing is you're just 1 click away from the best 15 minutes of your day. You learn the board by having it argue with you, and learn acceptance by accepting it for what it is. Game is Free in the browser, and the second biggest thing on my bench right now.
+After you've done learning, you deserve a moment of joy with family and friends for your soul. In that case what could be more fun than Chess, with a quirk that nobody agreed the rules. Power-up tiles, rule cards, chaos events, multiplayer with Twitch chat wired in (must be an infamous streamer's wild dream), and the best thing is you're just 1 click away from the best 15 minutes of your day. You learn the board by having it argue with you, and learn acceptance by accepting it for what it is. The game is free in the browser, and the second biggest thing on my bench right now.
 
 ---
 
@@ -74,7 +76,7 @@ I build machinery that enhances Focus. Learning takes work, and anything promisi
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
-Browser extensions for Firefox and Chrome, static sites on Cloudflare Workers, desktop apps for Windows, and whatever else the idea turns out to need.
+Browser extensions for Firefox and Chrome, static sites on Cloudflare Workers, desktop and mobile apps, and whatever else the idea turns out to need.
 
 ---
 
