@@ -44,7 +44,7 @@ The watching is the easy part. The tool is there so your effort goes into the la
 
 A knowledge workspace for Windows, Linux, iPhone and iPad (Android in preview) that works the second you open it. Notes, a research graph, browser-style workspaces, tasks, documents, spreadsheets, and a media player built in. It's for the part of studying that happens after the lesson. Friendly to AI agents, and free.
 
-[![App Store](https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/us/app/leonote/id6848316539) [![Source](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Olexify/Leonote)
+[![App Store](https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/us/app/leonote/id6848316539) [![Google Play](https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=app.leonote) [![Source](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Olexify/Leonote)
 
 ### ♟️ Rook, Paper, Scissors! · [RookPaperScissors.com](https://rookpaperscissors.com)
 
